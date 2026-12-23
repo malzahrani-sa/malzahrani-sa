@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Mohammed Alzahrani, Data and Business Analytics, Information Science, Knowledge Management" width="100%">
+<img src="assets/banner.svg" alt="Mohammed Alzahrani, Data and Business Analytics, Information Science" width="100%">
 
 I'm an Information Science student at King Abdulaziz University in Jeddah, focused on **data analysis**, **business analytics** and **knowledge management**. I like taking messy information, organizing it, and turning it into something people can use to make a decision.
 
