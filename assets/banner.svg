@@ -2,16 +2,12 @@
   <title id="t">Mohammed Alzahrani</title>
   <desc id="d">Data and Business Analytics, Information Science, Knowledge Management</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1f2a"/>
-      <stop offset="1" stop-color="#0f3a3f"/>
-    </linearGradient>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2fb8a0"/>
-      <stop offset="1" stop-color="#2fb8a0" stop-opacity=".12"/>
+      <stop offset="0" stop-color="#0d4f4c"/>
+      <stop offset="1" stop-color="#0d4f4c" stop-opacity=".45"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="#9a9a9a"/>
   <g fill="url(#bar)">
     <rect x="776" y="196" width="40" height="64" rx="4"/>
     <rect x="836" y="172" width="40" height="88" rx="4"/>
@@ -20,15 +16,15 @@
     <rect x="1016" y="116" width="40" height="144" rx="4"/>
     <rect x="1076" y="84" width="40" height="176" rx="4"/>
   </g>
-  <path d="M764 260H1128" stroke="#5f8088" stroke-width="1.5"/>
-  <path d="M796 168L856 142L916 156L976 110L1036 86L1096 50" fill="none" stroke="#f2c14e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#0f3036" stroke="#f2c14e" stroke-width="3.5">
+  <path d="M764 260H1128" stroke="#3c4648" stroke-width="1.5"/>
+  <path d="M796 168L856 142L916 156L976 110L1036 86L1096 50" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0d4f4c" stroke="#ffffff" stroke-width="3.5">
     <circle cx="796" cy="168" r="6"/><circle cx="856" cy="142" r="6"/><circle cx="916" cy="156" r="6"/>
     <circle cx="976" cy="110" r="6"/><circle cx="1036" cy="86" r="6"/><circle cx="1096" cy="50" r="6"/>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-    <text x="64" y="136" font-size="58" font-weight="700" fill="#ffffff">Mohammed Alzahrani</text>
-    <text x="66" y="186" font-size="28" fill="#7fe0cd">Data &amp; Business Analytics</text>
-    <text x="66" y="226" font-size="22" fill="#c3d6d9">Information Science student, King Abdulaziz University</text>
+    <text x="64" y="136" font-size="58" font-weight="700" fill="#11181a">Mohammed Alzahrani</text>
+    <text x="66" y="186" font-size="28" fill="#073b39" font-weight="600">Data &amp; Business Analytics</text>
+    <text x="66" y="226" font-size="22" fill="#1c2527">Information Science | Knowledge Management</text>
   </g>
 </svg>

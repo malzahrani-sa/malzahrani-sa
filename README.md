@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Mohammed Alzahrani, Data and Business Analytics, Information Science student at King Abdulaziz University" width="100%">
+<img src="assets/banner.svg" alt="Mohammed Alzahrani, Data and Business Analytics, Information Science, Knowledge Management" width="100%">
 
 I'm an Information Science student at King Abdulaziz University in Jeddah, focused on **data analysis**, **business analytics** and **knowledge management**. I like taking messy information, organizing it, and turning it into something people can use to make a decision.
 
@@ -6,13 +6,10 @@ I'm an Information Science student at King Abdulaziz University in Jeddah, focus
 
 ## Skills
 
-| Area | What I work with |
-| :--- | :--- |
-| **Data analysis** | Python, SQL, Microsoft Excel, data storytelling |
-| **Business analytics** | Financial and profitability analysis, data-driven decision support |
-| **Information management** | Organizing and structuring data, knowledge management, relational databases |
-| **AI tools** | Generative AI, prompt engineering |
-| **Working with people** | Team leadership, project coordination, event planning |
+- **Data:** Microsoft Excel, organizing and structuring data
+- **Currently learning:** Python and SQL for data analysis
+- **AI tools:** generative AI and prompt writing
+- **Teamwork:** project coordination, working in student teams
 
 ## Experience
 
